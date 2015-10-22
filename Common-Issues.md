@@ -23,3 +23,5 @@ Currently several dependencies seem to be missing from requirements.txt. Try:<br
 `sudo pip install requests`<br>
 `sudo pip install pycaption` (Note: pycaption seems to be already mentioned in requirements.txt)<br>
 
+**Vagrant Won't Set Up Video Symlinks**<br>
+Some versions of VirtualBox have trouble with symlinks. Try updating to the latest version.

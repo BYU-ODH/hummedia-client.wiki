@@ -1,1 +1,2 @@
-Welcome to the hummedia-client wiki!
+# Hummedia Client Wiki
+[[Common Issues|Common-Issues]]

@@ -25,3 +25,7 @@ Currently several dependencies seem to be missing from requirements.txt. Try:<br
 
 **Vagrant Won't Set Up Video Symlinks**<br>
 Some versions of VirtualBox have trouble with symlinks. Try updating to the latest version.
+
+**Vagrant Error: Unknown configuration section 'hostsupdater'.**<br>
+Install the hostsupdater plugin:<br>
+`vagrant plugin install vagrant-hostsupdater`
